@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "This is the formal proof for a paper. Please cite the paper by its DOI."
+type: software
+title: "How Long Can a Ring Pass for Chance? The Lean 4 proofs"
+authors:
+  - family-names: Bartlett
+    given-names: Chris
+    orcid: "https://orcid.org/0009-0001-3323-0131"
+license: MIT
+repository-code: "https://github.com/BartlettCJ/rare-histories-lean"
+keywords:
+  - Lean 4
+  - formal verification
+  - circular words
+  - word frequencies
+  - optimal stopping
+preferred-citation:
+  type: article
+  title: "How Long Can a Ring Pass for Chance? Rare Histories and the Capacity of a Recurrent Source"
+  authors:
+    - family-names: Bartlett
+      given-names: Chris
+      orcid: "https://orcid.org/0009-0001-3323-0131"
+  version: "1.030"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25757900"
+  url: "https://doi.org/10.5281/zenodo.25757900"
