@@ -1,14 +1,14 @@
-# How Long Can a Ring Pass for Chance? The Lean 4 proofs
+# Can a Fixed Future Look Like Chance? The Lean 4 proofs
 
 [![Build](https://github.com/BartlettCJ/rare-histories-lean/actions/workflows/build.yml/badge.svg)](https://github.com/BartlettCJ/rare-histories-lean/actions/workflows/build.yml)
 
 This repository is the formal proof that accompanies the paper
 
-> Chris Bartlett, *How Long Can a Ring Pass for Chance? Rare Histories and the Capacity of a Recurrent Source*, working paper, version 1.030.
+> Chris Bartlett, *Can a Fixed Future Look Like Chance? Rare Histories and the Price of Memory on a Finite Cycle*, working paper, version 1.039.
 > DOI [10.5281/zenodo.25757900](https://doi.org/10.5281/zenodo.25757900).
 
-Every numbered result of the paper, Theorems 1 to 7 and Lemma 3, is proved here. The files are the `lean/` folder of the
-archive on the paper's Zenodo record. This README is the archive's own, with this preface added.
+Every numbered result of the paper, Theorems 1, 2 and 4 to 7 and Lemma 3, is proved here. The files are the `lean/`
+folder of the archive on the paper's Zenodo record. This README is the archive's own, with this preface added.
 
 ## Building from this repository
 
@@ -18,7 +18,7 @@ the audited declarations; `axioms.txt` records them. GitHub runs the same build 
 
 ## The archive's README
 
-Lean proofs for the working paper by Chris Bartlett, version 1.030, DOI 10.5281/zenodo.25757900.
+Lean proofs for the working paper by Chris Bartlett, version 1.039, DOI 10.5281/zenodo.25757900.
 
 The file RareHistories.lean contains the verified source with mathlib imports.
 Lean 4.19.0 and mathlib at revision c44e0c8ee63ca166450922a373c7409c5d26b00b are required.
